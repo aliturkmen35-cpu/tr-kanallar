@@ -1,6 +1,6 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-01 06:33 UTC · 59/62 kanal erişilebilir
+Son kontrol: 2026-12-02 03:56 UTC · 58/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
@@ -16,7 +16,7 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TV8 | ✅ |  |
 | Kanal 7 | ✅ |  |
 | Teve2 | ✅ |  |
-| National Geographic | ✅ | resmi YouTube canlı yayını |
+| National Geographic | ⚠️ | resmi YouTube canlı yayını |
 | Nat Geo Wild | ✅ | resmi YouTube canlı yayını |
 | 360 | ✅ |  |
 | TRT Haber | ✅ |  |
@@ -32,9 +32,9 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TRT Müzik | ✅ |  |
 | TRT Türk | ✅ |  |
 | TRT Avaz | ✅ |  |
-| TRT Kurdî | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| TRT Kurdî | ✅ |  |
 | TRT 2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
-| TRT Genç | ✅ |  |
+| TRT Genç | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | A2 | ✅ |  |
 | Euro D | ✅ |  |
 | Dream Türk | ✅ |  |
