@@ -96,7 +96,9 @@ def works(url, headers):
 def youtube_is_live(video_id):
     try:
         _, page = fetch(f"https://www.youtube.com/watch?v={video_id}")
-        return '"isLive":true' in page
+        # "isLive":true, bitmiş ya da başlamamış yayın sayfasında da geçer; o an
+        # yayında olup olmadığını "isLiveNow" söyler.
+        return '"isLiveNow":true' in page
     except Exception:
         return None  # bilinmiyor
 
