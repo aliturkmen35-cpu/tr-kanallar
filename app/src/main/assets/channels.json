@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "updated": "2026-10-25 10:00 UTC",
+  "version": 27,
+  "updated": "2026-12-02 13:45 UTC",
   "channels": [
     {
       "id": "trt1",
@@ -20,8 +20,12 @@
       "pageHeaders": {
         "Referer": "https://www.atv.com.tr/"
       },
-      "youtube": "s62-b2AkWmw",
-      "youtubeChannel": "UCUVZ7T_kwkxDOGFcDlFI-hg"
+      "youtube": "ykRVR5Vc2WU",
+      "youtubeChannel": "UCUVZ7T_kwkxDOGFcDlFI-hg",
+      "fallbackUrl": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
+      "backups": [
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
+      ]
     },
     {
       "id": "showtv",
@@ -50,7 +54,7 @@
       "page": "https://www.kanald.com.tr/canli-yayin",
       "pattern": "https://demiroren\\.daioncdn\\.net/kanald/[^\\\"'<>\\s]+",
       "iptv": "KanalD.tr",
-      "youtube": "b94j0fwsPGQ",
+      "youtube": "RXzn_Ie-Ulc",
       "youtubeChannel": "UCFoe1tg8MuHjRzmqXtV816A",
       "webProxy": true
     },
@@ -74,8 +78,11 @@
       "category": "Ulusal",
       "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
       "iptv": "NOWTV.tr",
-      "youtube": "--HNcSaI5Gs",
-      "youtubeChannel": "UCJe13zu6MyE6Oueac41KAqg"
+      "youtube": "Src56IfFFzQ",
+      "youtubeChannel": "UCJe13zu6MyE6Oueac41KAqg",
+      "backups": [
+        "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
+      ]
     },
     {
       "id": "tv8",
@@ -88,8 +95,11 @@
       "page": "https://www.tv8.com.tr/canli-yayin",
       "pattern": "https://tv8\\.daioncdn\\.net/[^\\\"'<>\\s]+",
       "iptv": "TV8.tr",
-      "web": false,
-      "fallbackUrl": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8"
+      "webYoutube": true,
+      "fallbackUrl": "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+      "youtube": "r8EWWWSlSfg",
+      "youtubeChannel": "UCp4N3g1zcvp8WE2qJ_JKqBg",
+      "youtubeUploads": true
     },
     {
       "id": "kanal7",
@@ -103,7 +113,10 @@
       "pattern": "https://kanal7\\.daioncdn\\.net/[^\\\"'<>\\s]+",
       "iptv": "Kanal7.tr",
       "fallbackUrl": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
-      "webUrl": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8"
+      "webUrl": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
+      "backups": [
+        "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8"
+      ]
     },
     {
       "id": "teve2",
@@ -123,7 +136,7 @@
       "name": "National Geographic",
       "category": "Belgesel",
       "url": "",
-      "youtube": "tbLcWRxPel0",
+      "youtube": "5Z5z9s-A7Vk",
       "youtubeChannel": "UCpVm7bg6pXKo1Pr6k5kxG9A",
       "note": "Resmi YouTube canlı yayını (@NatGeo)"
     },
@@ -140,14 +153,13 @@
       "id": "tv360",
       "name": "360",
       "category": "Ulusal",
-      "url": "https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8",
+      "url": "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
       "headers": {
         "Referer": "https://www.tv360.com.tr/"
       },
       "page": "https://www.tv360.com.tr/canli-yayin",
-      "pattern": "https://turkmedya-live\\.ercdn\\.net/tv360/[^\\\"'<>\\s]+",
-      "iptv": "360.tr",
-      "fallbackUrl": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8"
+      "pattern": "https://360tv-live\\.lg\\.mncdn\\.com/[^\\\"'<>\\s]+\\.m3u8",
+      "iptv": "360.tr"
     },
     {
       "id": "trthaber",
@@ -171,7 +183,7 @@
       "iptv": "HaberturkTV.tr",
       "web": false,
       "fallbackUrl": "https://tv.ensonhaber.com/haberturk/haberturk.m3u8",
-      "youtube": "1r-TDzlI3mA",
+      "youtube": "s4KIyYkwiM0",
       "youtubeChannel": "UCn6dNfiRE_Xunu7iMyvD7AA"
     },
     {
@@ -204,7 +216,10 @@
       "youtube": "6N8_r2uwLEc",
       "youtubeChannel": "UCV6zcRug6Hqp1UX_FdyUeBg",
       "iptv": "CNNTurk.tr",
-      "webYoutube": true
+      "webYoutube": true,
+      "backups": [
+        "http://85.117.61.84/cnnturk/index.m3u8"
+      ]
     },
     {
       "id": "halktv",
@@ -232,7 +247,10 @@
       "pattern": "\\\"VideoUrl\\\":\\\"([^\\\"]+)\\\"",
       "iptv": "AHaber.tr",
       "fallbackUrl": "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8",
-      "youtube": "7sQ0EWD99Fw",
+      "backups": [
+        "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8"
+      ],
+      "youtube": "VGXOgMifvpk",
       "youtubeChannel": "UCKQhfw-lzz0uKnE1fY1PsAA"
     },
     {
@@ -247,7 +265,7 @@
       "pattern": "https://canli\\.tgrthaber\\.com/[^\\\"'<>\\s]+\\.m3u8",
       "iptv": "TGRTHaber.tr",
       "fallbackUrl": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8",
-      "youtube": "MUmXnWIOkN8",
+      "youtube": "WX29nlgdqho",
       "youtubeChannel": "UCzgrZ-CndOoylh2_e72nSBQ"
     },
     {
@@ -257,6 +275,11 @@
       "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
       "iptv": "TRTWorld.tr",
       "fallbackUrl": "https://cdn.pishow.tv/ott/live/266/master.m3u8",
+      "backups": [
+        "https://fta.ektv.in/live/416/master.m3u8",
+        "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
+        "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8"
+      ],
       "youtube": "JV5w1MhzcfQ",
       "youtubeChannel": "UC7fWeaHhqgM4Ry-RMpM2YYw"
     },
@@ -266,7 +289,7 @@
       "category": "Haber",
       "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
       "iptv": "TRTArabi.tr",
-      "youtube": "sat-YpJQ-fg",
+      "youtube": "b-fcHOnDXDc",
       "youtubeChannel": "UC5GvVahlgulCyo4cshSmbcg"
     },
     {
@@ -291,7 +314,10 @@
       "name": "TRT Türk",
       "category": "Diğer",
       "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
-      "iptv": "TRTTurk.tr"
+      "iptv": "TRTTurk.tr",
+      "backups": [
+        "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8"
+      ]
     },
     {
       "id": "trtavaz",
@@ -314,7 +340,9 @@
       "name": "TRT 2",
       "category": "Ulusal",
       "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-      "iptv": "TRT2.tr"
+      "iptv": "TRT2.tr",
+      "youtube": "IGGDdIY6ZFQ",
+      "youtubeChannel": "UC2r8FIjCvkYbcbxVe5koa_g"
     },
     {
       "id": "trtgenc",
@@ -329,7 +357,7 @@
       "category": "Ulusal",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8",
       "iptv": "A2TV.tr",
-      "youtube": "UPKASvgEYFY",
+      "youtube": "GqkJcl5S2_A",
       "youtubeChannel": "UCNcexIxh3KbJUQYeh9FeSUA"
     },
     {
@@ -354,7 +382,11 @@
       "category": "Müzik",
       "url": "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
       "iptv": "PowerTurkTV.tr",
-      "fallbackUrl": "https://mn-nl.mncdn.com/blutv_powerturk/smil:powerturk_sd.smil/playlist.m3u8"
+      "fallbackUrl": "https://mn-nl.mncdn.com/blutv_powerturk/smil:powerturk_sd.smil/playlist.m3u8",
+      "backups": [
+        "https://powerturk.blutv.com/blutv_powerturk/powerturk_sd.smil/playlist.m3u8",
+        "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8"
+      ]
     },
     {
       "id": "number1",
@@ -430,7 +462,7 @@
       "name": "Power FM",
       "category": "Radyo",
       "type": "radio",
-      "url": "https://listen.powerapp.com.tr/powerfm/mpeg/icecast.audio"
+      "url": "https://live.powerapp.com.tr/powerfmadver/abr/playlist.m3u8"
     },
     {
       "id": "r-joyturk",
@@ -492,7 +524,7 @@
       "name": "Slow Türk",
       "category": "Radyo",
       "type": "radio",
-      "url": "https://radyo.duhnet.tv/slowturk"
+      "url": "https://stream.radyotvonline.net/hls/play/slowturk.m3u8"
     },
     {
       "id": "r-fenomen",
@@ -570,8 +602,13 @@
       "id": "tv4",
       "name": "TV 4",
       "category": "Ulusal",
-      "url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8",
-      "iptv": "TV4.tr"
+      "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
+      "iptv": "TV4.tr",
+      "headers": {
+        "Referer": "https://www.tv4.com.tr/"
+      },
+      "page": "https://www.tv4.com.tr/canli-yayin",
+      "pattern": "https://tv4-live\\.lg\\.mncdn\\.com/[^\\\"'<>\\s]+\\.m3u8"
     },
     {
       "id": "aspor",
@@ -579,7 +616,7 @@
       "category": "Spor",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
       "iptv": "ASpor.tr",
-      "youtube": "nol9os2B8zE",
+      "youtube": "DwFLd1Mg0eE",
       "youtubeChannel": "UCJElRTCNEmLemgirqvsW63Q"
     },
     {
