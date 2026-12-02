@@ -28,5 +28,5 @@ jobs:
             echo "Değişiklik yok"
           else
             git commit -m "Yayın akışı güncellendi"
-            git push
+            git push || (git pull --rebase --autostash && git push)
           fi

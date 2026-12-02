@@ -28,5 +28,5 @@ jobs:
             echo "Değişiklik yok"
           else
             git commit -m "Türkiye kanalları ve yedek adresler güncellendi (iptv-org)"
-            git push
+            git push || (git pull --rebase --autostash && git push)
           fi
