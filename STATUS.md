@@ -1,6 +1,6 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-04 21:55 UTC · 55/62 kanal erişilebilir
+Son kontrol: 2026-12-05 03:20 UTC · 57/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
@@ -12,7 +12,7 @@ bir kanal Türkiye'den açılıyor olabilir.
 | Show TV | ✅ |  |
 | Kanal D | ✅ |  |
 | Star TV | ✅ |  |
-| NOW | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| NOW | ✅ |  |
 | TV8 | ✅ |  |
 | Kanal 7 | ✅ |  |
 | Teve2 | ✅ |  |
@@ -33,7 +33,7 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TRT Türk | ✅ |  |
 | TRT Avaz | ✅ |  |
 | TRT Kurdî | ✅ |  |
-| TRT 2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| TRT 2 | ✅ |  |
 | TRT Genç | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | A2 | ✅ |  |
 | Euro D | ✅ |  |
