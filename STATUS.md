@@ -1,6 +1,6 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-07 01:24 UTC · 56/62 kanal erişilebilir
+Son kontrol: 2026-12-07 10:14 UTC · 56/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
