@@ -653,24 +653,19 @@ class MainActivity : AppCompatActivity() {
                     // İnternet zayıfsa kaliteyi düşürmesine izin ver: donup beklemektense
                     // 360p'ye (hatta daha aşağı) in, akıcı oynasın. İnternet açılınca kendi yükselir.
                     // Ses: birden fazla dil varsa Türkçe izi seç.
-                    // Ses kalitesi sınırı aşağıda internet hızına göre ayarlanır.
+                    // Ses izi sabit kalır (stereo): internet hızına göre 5.1 ↔ stereo ↔ düşük
+                    // kalite arasında gidip gelmesi sesin sürekli kısılıp açılmasına yol açıyordu.
                     .setPreferredAudioLanguages("tr", "tur")
-                    .setMaxAudioChannelCount(Int.MAX_VALUE)
+                    .setMaxAudioChannelCount(2)
                     .setMaxAudioBitrate(Int.MAX_VALUE)
             )
         }
-        audioTier = AUDIO_TIER_HIGH
-        lastAudioTierChange = 0L
         // İlk saniyelerde düşük kaliteden başlamasın diye TV'ye uygun bir başlangıç hızı tahmini
         // Açılışta interneti abartmayıp orta bir hızdan başla: zayıf Wi-Fi'de
         // ilk saniyelerde yüksek kaliteye zıplayıp donmasın.
         val bandwidthMeter = DefaultBandwidthMeter.Builder(this)
             .setInitialBitrateEstimate(3_000_000L)
             .build()
-        // İnternet hızı her ölçüldüğünde ses kalitesini hıza göre ayarla
-        bandwidthMeter.addEventListener(main) { _, _, bitrateEstimate ->
-            adaptAudioToBandwidth(trackSelector, bitrateEstimate)
-        }
         // Daha uzun arabellek: kısa internet dalgalanmalarında görüntü/ses kesilmesin
         // Oynatmaya başlamadan önce ve donma sonrası biraz daha fazla görüntü biriktir:
         // kısa internet dalgalanmaları tamponu boşaltıp görüntüyü dondurmasın.
@@ -694,7 +689,12 @@ class MainActivity : AppCompatActivity() {
                 /* handleAudioFocus = */ true
             )
             .build().also { p ->
+            leveler.attach(p.audioSessionId)
             p.addListener(object : Player.Listener {
+                override fun onAudioSessionIdChanged(audioSessionId: Int) {
+                    leveler.attach(audioSessionId)
+                }
+
                 override fun onPlayerError(error: PlaybackException) {
                     val ch = channels.getOrNull(current)
                     // Radyo ve kendi yayınından vazgeçmeyen kanallar (ör. ATV):
@@ -990,13 +990,11 @@ class MainActivity : AppCompatActivity() {
         private const val STALL_TIMEOUT_MS = 8_000L   // bundan uzun donarsa sıradaki kaynak
         private const val STALL_WINDOW_MS = 120_000L  // bu süre içinde…
         private const val STALL_COUNT = 3             // …bu kadar takılırsa sıradaki kaynak
-        private const val AUDIO_TIER_LOW = 0
-        private const val AUDIO_TIER_MID = 1
-        private const val AUDIO_TIER_HIGH = 2
     }
 
     // ---- Radyo arka planı: şömine videosu ya da doğa manzarası ----
 
+    private val leveler = AudioLeveler()
     private var bgPlayer: ExoPlayer? = null
     private var fireUnsupported = false
 
@@ -1051,38 +1049,6 @@ class MainActivity : AppCompatActivity() {
     // ---- Ses kalitesi: internet hızına göre ----
     // Yavaş internette yüksek bit hızlı / 5.1 ses izi görüntüden pay yer ve takılmaya yol açar.
     // Hız düşünce sesi stereo ve daha düşük bit hızına indir, hız düzelince en iyi kaliteye geri çık.
-
-    private var audioTier = AUDIO_TIER_HIGH
-    private var lastAudioTierChange = 0L
-
-    private fun adaptAudioToBandwidth(selector: DefaultTrackSelector, bitrateEstimate: Long) {
-        if (bitrateEstimate <= 0) return
-        // Eşikler arasında gidip gelmesin: yukarı çıkmak için hızın eşiği %30 aşması gerekir
-        // < 1,5 Mbps: düşük · 1,5–4 Mbps: orta · > 4 Mbps: en iyi
-        val target = when {
-            bitrateEstimate < 1_500_000L -> AUDIO_TIER_LOW
-            audioTier == AUDIO_TIER_LOW && bitrateEstimate < 1_950_000L -> AUDIO_TIER_LOW
-            bitrateEstimate < 4_000_000L -> AUDIO_TIER_MID
-            audioTier != AUDIO_TIER_HIGH && bitrateEstimate < 5_200_000L -> AUDIO_TIER_MID
-            else -> AUDIO_TIER_HIGH
-        }
-        if (target == audioTier) return
-        val now = System.currentTimeMillis()
-        // Düşürme hemen olur; yükseltme en fazla 20 saniyede bir (ses izi sık sık değişmesin)
-        if (target > audioTier && now - lastAudioTierChange < 20_000L) return
-        audioTier = target
-        lastAudioTierChange = now
-        val (maxBitrate, maxChannels) = when (target) {
-            AUDIO_TIER_LOW -> 64_000 to 2
-            AUDIO_TIER_MID -> 128_000 to 2
-            else -> Int.MAX_VALUE to Int.MAX_VALUE
-        }
-        selector.setParameters(
-            selector.buildUponParameters()
-                .setMaxAudioBitrate(maxBitrate)
-                .setMaxAudioChannelCount(maxChannels)
-        )
-    }
 
     private fun screenHeight(): Int {
         val d = if (Build.VERSION.SDK_INT >= 30) display
@@ -1373,6 +1339,7 @@ class MainActivity : AppCompatActivity() {
         main.removeCallbacks(stallWatch)
         main.removeCallbacks(openWatch)
         player?.release()
+        leveler.release()
         player = null
         playerView.player = null
         bgPlayer?.release()

@@ -35,6 +35,7 @@ private class AlinsSession(private val ctx: Context) : TvInputService.Session(ct
     private var surface: Surface? = null
     private var tuneToken = 0
     private var volume = 1f
+    private val leveler = AudioLeveler()
 
     override fun onSetSurface(s: Surface?): Boolean {
         surface = s
@@ -71,6 +72,15 @@ private class AlinsSession(private val ctx: Context) : TvInputService.Session(ct
         val p = player ?: ExoPlayer.Builder(ctx).build().also { pl ->
             pl.setVideoSurface(surface)
             pl.volume = volume
+            // Ses izi sabit (stereo) ve dengeli: seviye kalite/reklamla inip çıkmasın
+            pl.trackSelectionParameters = pl.trackSelectionParameters.buildUpon()
+                .setPreferredAudioLanguages("tr", "tur")
+                .setMaxAudioChannelCount(2)
+                .build()
+            leveler.attach(pl.audioSessionId)
+            pl.addListener(object : Player.Listener {
+                override fun onAudioSessionIdChanged(audioSessionId: Int) = leveler.attach(audioSessionId)
+            })
             player = pl
         }
         p.clearMediaItems()
@@ -111,6 +121,7 @@ private class AlinsSession(private val ctx: Context) : TvInputService.Session(ct
         tuneToken++
         main.removeCallbacksAndMessages(null)
         player?.release()
+        leveler.release()
         player = null
         io.shutdownNow()
     }
