@@ -64,6 +64,15 @@ BAD_HOSTS = ("mangeinde", "siteyaptim", "tv.vin", "streameast", "crichd", "hesgo
 # Farsça/Arapça/İngilizce kanallar (GEM, Al-..., TRT World) yabancı sayılır.
 TR_LANGS = {"tur", "kmr", "kur", "ckb", "zza", "aze"}
 FOREIGN_NAME = re.compile(r"^(gem\b|al[- ]|almahriah|elsharq|mekameleen|thaqalayn|qaf\b|trt (arabi|world))", re.I)
+# Alin's kanallarına çıplak IP adresli yeniden yayın (ör. ev internet hattı) yedek yazılmaz:
+# kanalın kendi sunucusu değil.
+RAW_IP = re.compile(r"^\d{1,3}(\.\d{1,3}){3}$")
+
+
+def raw_ip(url):
+    return bool(RAW_IP.match(urlparse(url).hostname or ""))
+
+
 # En fazla kaç adres tutulur (ana + yedekler). Uygulama sırayla dener.
 MAX_URLS = 6
 
@@ -378,6 +387,8 @@ def main():
             if not title or bad(title, url):
                 continue
             if cid in curated:
+                if raw_ip(url):
+                    continue
                 c = curated[cid]
                 if url not in (c.get("url"), c.get("fallbackUrl")) and not c.get("fallbackUrl") and not c.get("stayOriginal"):
                     c["fallbackUrl"] = url
@@ -417,7 +428,7 @@ def main():
         if not c or c.get("stayOriginal") or c.get("type") == "radio":
             continue
         cur = {c.get("url"), c.get("fallbackUrl")} | set(c.get("backups") or [])
-        add = [u for u in dict.fromkeys(urls) if u not in cur and not any(h in u for h in BAD_HOSTS)]
+        add = [u for u in dict.fromkeys(urls) if u not in cur and not any(h in u for h in BAD_HOSTS) and not raw_ip(u)]
         if check:
             add = [u for u in add if host_exists(u)]
         add.sort(key=health_rank)

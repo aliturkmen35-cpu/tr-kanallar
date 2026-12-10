@@ -116,7 +116,11 @@ def update_youtube(ch):
         print(f"  YouTube kontrol edilemedi: {e}")
         return False
     m = re.search(r'<link rel="canonical" href="https://www\.youtube\.com/watch\?v=([\w-]{11})"', html)
-    if m and m.group(1) != current:
+    if not m:
+        # Kanalda o an canlı yayın yok ya da YouTube bot denetimi sayfası döndü.
+        print(f"  YouTube yedeği {current or '-'} canlı değil, kanalda yeni canlı yayın bulunamadı")
+        return False
+    if m.group(1) != current:
         print(f"  YouTube canlı yayını değişti: {m.group(1)}")
         ch["youtube"] = m.group(1)
         return True
