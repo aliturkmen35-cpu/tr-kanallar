@@ -1,8 +1,8 @@
 {
-  "versionCode": 38,
-  "versionName": "3.27",
-  "url": "https://github.com/aliturkmen35-cpu/tr-kanallar/releases/download/v3.27/Alins-TV-3.27.apk",
-  "sha256": "00380d48c9a8cafc672d28316b2fcff6322c12789fcc3b87378a651a16ac6378",
+  "versionCode": 39,
+  "versionName": "3.28",
+  "url": "https://github.com/aliturkmen35-cpu/tr-kanallar/releases/download/v3.28/Alins-TV-3.28.apk",
+  "sha256": "a476f95500b70ec366dd5978ab8584c30f8ea29d60afd9f1dd9bc7813eb81d7b",
   "minSdk": 21,
-  "notes": "Güncel kanal listesi: 360, TV 4 ve National Geographic yenilendi."
+  "notes": "Ses artık sabit: internet hızı değişince ses kısılıp açılmıyor, kanallar ve reklamlar arasında ses seviyesi dengelendi."
 }
