@@ -1,6 +1,6 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-17 01:32 UTC · 57/62 kanal erişilebilir
+Son kontrol: 2026-12-17 08:05 UTC · 49/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
@@ -8,11 +8,11 @@ bir kanal Türkiye'den açılıyor olabilir.
 | Kanal | Durum | Not |
 |---|---|---|
 | TRT 1 | ✅ |  |
-| ATV | ✅ |  |
+| ATV | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | Show TV | ✅ |  |
 | Kanal D | ✅ |  |
 | Star TV | ✅ |  |
-| NOW | ✅ |  |
+| NOW | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TV8 | ✅ |  |
 | Kanal 7 | ✅ |  |
 | Teve2 | ✅ |  |
@@ -26,7 +26,7 @@ bir kanal Türkiye'den açılıyor olabilir.
 | Halk TV | ✅ |  |
 | A Haber | ✅ |  |
 | TGRT Haber | ✅ |  |
-| TRT World | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| TRT World | ✅ |  |
 | TRT Arabi | ✅ |  |
 | TRT Çocuk | ✅ |  |
 | TRT Müzik | ✅ |  |
@@ -34,17 +34,17 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TRT Avaz | ✅ |  |
 | TRT Kurdî | ✅ |  |
 | TRT 2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
-| TRT Genç | ✅ |  |
-| A2 | ✅ |  |
+| TRT Genç | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| A2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | Euro D | ✅ |  |
 | Dream Türk | ✅ |  |
 | Power Türk TV | ✅ |  |
 | Number 1 TV | ✅ |  |
-| CNBC-e | ✅ |  |
+| CNBC-e | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | 24 TV | ✅ |  |
 | HT Spor | ✅ |  |
-| Minika Çocuk | ✅ |  |
-| Minika Go | ✅ |  |
+| Minika Çocuk | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| Minika Go | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | Diyanet TV | ✅ |  |
 | Power Türk | ✅ |  |
 | Power FM | ✅ |  |
@@ -64,8 +64,8 @@ bir kanal Türkiye'den açılıyor olabilir.
 | Pal Nostalji | ✅ |  |
 | Radyo 45'lik | ✅ |  |
 | TRT Diyanet Çocuk | ✅ |  |
-| TRT EBA | ✅ |  |
+| TRT EBA | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TBMM TV | ✅ |  |
 | TV 4 | ✅ |  |
-| A Spor | ✅ |  |
+| A Spor | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TJK TV | ✅ |  |
