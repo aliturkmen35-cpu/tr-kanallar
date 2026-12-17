@@ -1,18 +1,18 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-17 15:01 UTC · 50/62 kanal erişilebilir
+Son kontrol: 2026-12-17 19:40 UTC · 56/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
 
 | Kanal | Durum | Not |
 |---|---|---|
-| TRT 1 | ✅ |  |
-| ATV | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| TRT 1 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| ATV | ✅ |  |
 | Show TV | ✅ |  |
 | Kanal D | ✅ |  |
 | Star TV | ✅ |  |
-| NOW | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| NOW | ✅ |  |
 | TV8 | ✅ |  |
 | Kanal 7 | ✅ |  |
 | Teve2 | ✅ |  |
@@ -28,23 +28,23 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TGRT Haber | ✅ |  |
 | TRT World | ✅ |  |
 | TRT Arabi | ✅ |  |
-| TRT Çocuk | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| TRT Çocuk | ✅ |  |
 | TRT Müzik | ✅ |  |
 | TRT Türk | ✅ |  |
 | TRT Avaz | ✅ |  |
-| TRT Kurdî | ✅ |  |
+| TRT Kurdî | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TRT 2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TRT Genç | ✅ |  |
-| A2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| A2 | ✅ |  |
 | Euro D | ✅ |  |
 | Dream Türk | ✅ |  |
 | Power Türk TV | ✅ |  |
 | Number 1 TV | ✅ |  |
-| CNBC-e | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| CNBC-e | ✅ |  |
 | 24 TV | ✅ |  |
 | HT Spor | ✅ |  |
-| Minika Çocuk | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
-| Minika Go | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| Minika Çocuk | ✅ |  |
+| Minika Go | ✅ |  |
 | Diyanet TV | ✅ |  |
 | Power Türk | ✅ |  |
 | Power FM | ✅ |  |
@@ -67,5 +67,5 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TRT EBA | ✅ |  |
 | TBMM TV | ✅ |  |
 | TV 4 | ✅ |  |
-| A Spor | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| A Spor | ✅ |  |
 | TJK TV | ✅ |  |
