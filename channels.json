@@ -1,6 +1,6 @@
 {
-  "version": 28,
-  "updated": "2026-12-18 02:37 UTC",
+  "version": 29,
+  "updated": "2026-12-18 23:49 UTC",
   "channels": [
     {
       "id": "trt1",
@@ -185,7 +185,7 @@
       "iptv": "HaberturkTV.tr",
       "web": false,
       "fallbackUrl": "https://tv.ensonhaber.com/haberturk/haberturk.m3u8",
-      "youtube": "s4KIyYkwiM0",
+      "youtube": "LKrcsLN1-n0",
       "youtubeChannel": "UCn6dNfiRE_Xunu7iMyvD7AA"
     },
     {
