@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updated": "2026-12-02 13:45 UTC",
+  "version": 28,
+  "updated": "2026-12-18 02:37 UTC",
   "channels": [
     {
       "id": "trt1",
@@ -54,7 +54,7 @@
       "page": "https://www.kanald.com.tr/canli-yayin",
       "pattern": "https://demiroren\\.daioncdn\\.net/kanald/[^\\\"'<>\\s]+",
       "iptv": "KanalD.tr",
-      "youtube": "RXzn_Ie-Ulc",
+      "youtube": "RspfJxOSmiQ",
       "youtubeChannel": "UCFoe1tg8MuHjRzmqXtV816A",
       "webProxy": true
     },
@@ -169,7 +169,7 @@
       "category": "Haber",
       "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
       "iptv": "TRTHaber.tr",
-      "youtube": "SiB4y9mXhHI",
+      "youtube": "wQyRme4Sans",
       "youtubeChannel": "UCBgTP2LOFVPmq15W-RH-WXA"
     },
     {
@@ -249,7 +249,7 @@
       "backups": [
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8"
       ],
-      "youtube": "VGXOgMifvpk",
+      "youtube": "yR1nA-RHGCY",
       "youtubeChannel": "UCKQhfw-lzz0uKnE1fY1PsAA"
     },
     {
@@ -279,7 +279,7 @@
         "https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8",
         "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8"
       ],
-      "youtube": "JV5w1MhzcfQ",
+      "youtube": "inJSphFFhaw",
       "youtubeChannel": "UC7fWeaHhqgM4Ry-RMpM2YYw"
     },
     {
@@ -324,7 +324,7 @@
       "category": "Diğer",
       "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
       "iptv": "TRTAvaz.tr",
-      "youtube": "b_EOXIGlAf8",
+      "youtube": "db7lZN-KeuU",
       "youtubeChannel": "UCib1E6oJRLd2pXkxqzxyg7A"
     },
     {
