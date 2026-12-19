@@ -1,6 +1,6 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-19 19:15 UTC · 53/62 kanal erişilebilir
+Son kontrol: 2026-12-19 22:27 UTC · 53/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
@@ -27,10 +27,10 @@ bir kanal Türkiye'den açılıyor olabilir.
 | A Haber | ✅ |  |
 | TGRT Haber | ✅ |  |
 | TRT World | ✅ |  |
-| TRT Arabi | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| TRT Arabi | ✅ |  |
 | TRT Çocuk | ✅ |  |
-| TRT Müzik | ✅ |  |
-| TRT Türk | ✅ |  |
+| TRT Müzik | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| TRT Türk | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TRT Avaz | ✅ |  |
 | TRT Kurdî | ✅ |  |
 | TRT 2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
@@ -67,5 +67,5 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TRT EBA | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TBMM TV | ✅ |  |
 | TV 4 | ✅ |  |
-| A Spor | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| A Spor | ✅ |  |
 | TJK TV | ✅ |  |
