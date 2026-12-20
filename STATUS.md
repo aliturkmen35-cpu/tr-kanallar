@@ -1,6 +1,6 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-20 13:02 UTC · 56/62 kanal erişilebilir
+Son kontrol: 2026-12-20 17:54 UTC · 57/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
@@ -45,7 +45,7 @@ bir kanal Türkiye'den açılıyor olabilir.
 | HT Spor | ✅ |  |
 | Minika Çocuk | ✅ |  |
 | Minika Go | ✅ |  |
-| Diyanet TV | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
+| Diyanet TV | ✅ |  |
 | Power Türk | ✅ |  |
 | Power FM | ✅ |  |
 | Joy Türk | ✅ |  |
