@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "updated": "2026-12-25 18:17 UTC",
+  "version": 32,
+  "updated": "2026-12-26 20:39 UTC",
   "channels": [
     {
       "id": "trt1",
@@ -54,7 +54,7 @@
       "page": "https://www.kanald.com.tr/canli-yayin",
       "pattern": "https://demiroren\\.daioncdn\\.net/kanald/[^\\\"'<>\\s]+",
       "iptv": "KanalD.tr",
-      "youtube": "RspfJxOSmiQ",
+      "youtube": "xITTBmPRij0",
       "youtubeChannel": "UCFoe1tg8MuHjRzmqXtV816A",
       "webProxy": true
     },
@@ -250,7 +250,7 @@
       "backups": [
         "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8"
       ],
-      "youtube": "yR1nA-RHGCY",
+      "youtube": "FD0P6eUzyzM",
       "youtubeChannel": "UCKQhfw-lzz0uKnE1fY1PsAA"
     },
     {
@@ -452,7 +452,7 @@
       "category": "Diğer",
       "url": "https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8",
       "iptv": "DiyanetTV.tr",
-      "youtube": "8KOE6__ogN8",
+      "youtube": "4MqrygRy04I",
       "youtubeChannel": "UC3d1AdmvAP6Jq16-WpD086g"
     },
     {
