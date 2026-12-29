@@ -1,6 +1,6 @@
 # Kanal durumu
 
-Son kontrol: 2026-12-29 12:00 UTC · 59/62 kanal erişilebilir
+Son kontrol: 2026-12-29 19:48 UTC · 57/62 kanal erişilebilir
 
 Kontrol GitHub'ın yurt dışındaki sunucularından yapılır. Burada kapalı görünen
 bir kanal Türkiye'den açılıyor olabilir.
@@ -33,7 +33,7 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TRT Türk | ✅ |  |
 | TRT Avaz | ✅ |  |
 | TRT Kurdî | ✅ |  |
-| TRT 2 | ✅ |  |
+| TRT 2 | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
 | TRT Genç | ✅ |  |
 | A2 | ✅ |  |
 | Euro D | ✅ |  |
@@ -68,4 +68,4 @@ bir kanal Türkiye'den açılıyor olabilir.
 | TBMM TV | ✅ |  |
 | TV 4 | ✅ |  |
 | A Spor | ✅ |  |
-| TJK TV | ✅ |  |
+| TJK TV | ⚠️ | yurt dışından erişilemedi ya da yayın kapalı |
